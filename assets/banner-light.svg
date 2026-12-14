@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Senior Skill Kit">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="180" rx="14" fill="url(#bg-light)" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="880" height="4" rx="2" fill="url(#accent-light)"/>
+  <text x="44" y="54" fill="#1d4ed8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.2">/SENIOR · ANTIGRAVITY + CLAUDE CODE</text>
+  <text x="44" y="96" fill="#0f172a" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="700">Senior Skill Kit</text>
+  <text x="44" y="124" fill="#475569" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">Criterio arquitectonico, depuracion de causa raiz, documentacion limpia y flujo Git en todas tus PCs.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="44" y="140" width="110" height="24" rx="6" fill="#eff6ff" stroke="#3b82f6"/>
+    <text x="99" y="156" fill="#1e3a8a" text-anchor="middle">Architect</text>
+
+    <rect x="164" y="140" width="128" height="24" rx="6" fill="#fffbeb" stroke="#f59e0b"/>
+    <text x="228" y="156" fill="#78350f" text-anchor="middle">Debug + Build</text>
+
+    <rect x="302" y="140" width="118" height="24" rx="6" fill="#f0fdf4" stroke="#22c55e"/>
+    <text x="361" y="156" fill="#14532d" text-anchor="middle">Review + Docs</text>
+
+    <rect x="430" y="140" width="136" height="24" rx="6" fill="#f5f3ff" stroke="#8b5cf6"/>
+    <text x="498" y="156" fill="#4c1d95" text-anchor="middle">Frontend + Git</text>
+  </g>
+</svg>

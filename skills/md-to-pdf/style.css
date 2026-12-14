@@ -1,0 +1,431 @@
+/* Estilo editorial limpio para vista HTML estilo markdownviewer y exportacion PDF Carta */
+* { box-sizing: border-box; }
+
+:root {
+	--bg: #ffffff;
+	--surface: #f8fafc;
+	--surface-alt: #f1f5f9;
+	--border: #e2e8f0;
+	--text: #1e293b;
+	--text-muted: #64748b;
+	--heading: #0f172a;
+	--accent: #0f766e;
+	--accent-soft: #f0fdfa;
+	--code-bg: #f1f5f9;
+	--code-fg: #be123c;
+}
+
+html.dark {
+	--bg: #0f172a;
+	--surface: #1e293b;
+	--surface-alt: #334155;
+	--border: #334155;
+	--text: #e2e8f0;
+	--text-muted: #94a3b8;
+	--heading: #f8fafc;
+	--accent: #2dd4bf;
+	--accent-soft: #134e4a;
+	--code-bg: #1e293b;
+	--code-fg: #fda4af;
+}
+
+html {
+	-webkit-print-color-adjust: exact;
+	print-color-adjust: exact;
+	background: var(--bg);
+}
+
+body {
+	font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+	font-size: 10.5pt;
+	line-height: 1.65;
+	color: var(--text);
+	background: var(--bg);
+	margin: 0;
+}
+
+.viewer-toolbar {
+	position: sticky;
+	top: 0;
+	z-index: 20;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 10px 24px;
+	background: var(--surface);
+	border-bottom: 1px solid var(--border);
+	font-size: 13px;
+}
+
+.viewer-toolbar .toolbar-title {
+	font-weight: 600;
+	color: var(--heading);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.viewer-toolbar .toolbar-actions {
+	display: flex;
+	gap: 8px;
+}
+
+.viewer-toolbar button {
+	cursor: pointer;
+	border: 1px solid var(--border);
+	background: var(--bg);
+	color: var(--text);
+	padding: 6px 12px;
+	border-radius: 6px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.viewer-toolbar button.primary {
+	background: var(--accent);
+	color: #ffffff;
+	border-color: var(--accent);
+}
+
+.doc-shell {
+	max-width: 920px;
+	margin: 0 auto;
+	padding: 28px 32px 48px;
+}
+
+.cover {
+	border-left: 5px solid var(--accent);
+	padding: 14px 18px;
+	margin-bottom: 18px;
+	background: linear-gradient(90deg, var(--accent-soft), transparent);
+	border-radius: 0 8px 8px 0;
+	break-inside: avoid;
+}
+
+.brand {
+	text-transform: uppercase;
+	letter-spacing: 0.14em;
+	font-size: 8.5pt;
+	color: var(--accent);
+	font-weight: 700;
+}
+
+.doc-title {
+	font-size: 24pt;
+	line-height: 1.18;
+	margin: 6px 0 4px;
+	color: var(--heading);
+	border: 0;
+	padding: 0;
+}
+
+.meta {
+	color: var(--text-muted);
+	font-size: 9pt;
+}
+
+.toc {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 12px 18px;
+	margin-bottom: 20px;
+	break-inside: avoid;
+}
+
+.toc h2 {
+	margin: 0 0 8px;
+	font-size: 11pt;
+	border: 0;
+	padding: 0;
+	color: var(--accent);
+}
+
+.toc ul {
+	margin: 0;
+	padding-left: 0;
+	list-style: none;
+	columns: 2;
+	column-gap: 24px;
+	font-size: 9.5pt;
+}
+
+.toc li {
+	break-inside: avoid;
+	margin-bottom: 2px;
+}
+
+.toc a {
+	color: var(--text);
+	text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+	color: var(--heading);
+	line-height: 1.28;
+	break-after: avoid;
+	page-break-after: avoid;
+}
+
+h2 {
+	font-size: 15pt;
+	margin: 24px 0 10px;
+	padding-bottom: 5px;
+	border-bottom: 1.5px solid var(--border);
+}
+
+h3 {
+	font-size: 12pt;
+	margin: 18px 0 8px;
+	color: var(--accent);
+}
+
+h4 {
+	font-size: 10.5pt;
+	margin: 14px 0 6px;
+}
+
+p, li {
+	orphans: 3;
+	widows: 3;
+}
+
+a {
+	color: var(--accent);
+	text-decoration: none;
+}
+
+code {
+	font-family: 'Cascadia Code', Consolas, monospace;
+	font-size: 8.8pt;
+	background: var(--code-bg);
+	padding: 1px 5px;
+	border-radius: 4px;
+	color: var(--code-fg);
+}
+
+pre {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-left: 4px solid var(--accent);
+	border-radius: 6px;
+	padding: 10px 14px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	word-break: break-word;
+	break-inside: avoid;
+	page-break-inside: avoid;
+}
+
+pre code {
+	background: none;
+	color: inherit;
+	padding: 0;
+	font-size: 8.4pt;
+	line-height: 1.48;
+}
+
+/* Tablas de datos */
+table.data-table {
+	border-collapse: collapse;
+	width: 100%;
+	margin: 12px 0 16px;
+	font-size: 9.2pt;
+	break-inside: auto;
+}
+
+table.data-table thead {
+	display: table-header-group;
+}
+
+table.data-table tr {
+	break-inside: avoid;
+	page-break-inside: avoid;
+}
+
+table.data-table th {
+	background: #0f766e;
+	color: #ffffff;
+	text-align: left;
+	padding: 7px 10px;
+	font-weight: 600;
+}
+
+table.data-table td {
+	padding: 7px 10px;
+	border-bottom: 1px solid var(--border);
+	vertical-align: top;
+}
+
+table.data-table tbody tr:nth-child(even) td {
+	background: var(--surface);
+}
+
+/* Tablas HTML usadas como Bento Grid de 2 columnas (sin thead) */
+table.bento-grid {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 10px;
+	margin: 8px -10px 14px;
+	table-layout: fixed;
+}
+
+table.bento-grid tr {
+	break-inside: avoid;
+	page-break-inside: avoid;
+}
+
+table.bento-grid td {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 12px 14px;
+	vertical-align: top;
+	font-size: 9.3pt;
+}
+
+table.bento-grid td ul {
+	margin: 6px 0 0;
+	padding-left: 18px;
+}
+
+/* Diagramas Mermaid */
+.mermaid-box {
+	background: #ffffff;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 12px;
+	margin: 14px 0 18px;
+	text-align: center;
+	break-inside: avoid;
+	page-break-inside: avoid;
+}
+
+.mermaid-box svg {
+	max-width: 100%;
+	height: auto;
+}
+
+/* Acordeones details */
+details {
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 10px 14px;
+	margin: 12px 0;
+	break-inside: avoid-page;
+}
+
+details summary {
+	cursor: pointer;
+	font-weight: 600;
+	color: var(--heading);
+	margin-bottom: 6px;
+}
+
+blockquote {
+	margin: 12px 0;
+	padding: 8px 14px;
+	border-left: 4px solid #94a3b8;
+	background: var(--surface);
+	color: var(--text-muted);
+	border-radius: 0 6px 6px 0;
+	break-inside: avoid;
+}
+
+.callout {
+	margin: 12px 0;
+	padding: 10px 14px;
+	border-radius: 6px;
+	border-left: 4px solid;
+	break-inside: avoid;
+	page-break-inside: avoid;
+	color: #1e293b;
+}
+
+.callout p {
+	margin: 4px 0;
+}
+
+.callout-title {
+	font-weight: 700;
+	font-size: 8.8pt;
+	letter-spacing: 0.06em;
+	margin-bottom: 4px;
+}
+
+.callout.note { background: #eff6ff; border-color: #3b82f6; }
+.callout.tip { background: #f0fdf4; border-color: #22c55e; }
+.callout.important { background: #faf5ff; border-color: #a855f7; }
+.callout.warning { background: #fffbeb; border-color: #f59e0b; }
+.callout.caution { background: #fef2f2; border-color: #ef4444; }
+
+img {
+	max-width: 100%;
+	height: auto;
+	break-inside: avoid;
+}
+
+/* Badges en fila sin deformarse */
+p img[src*="shields.io"] {
+	display: inline-block;
+	margin: 2px 3px;
+}
+
+hr {
+	border: 0;
+	border-top: 1px solid var(--border);
+	margin: 18px 0;
+}
+
+.page-break {
+	break-before: page;
+	page-break-before: always;
+	height: 0;
+	margin: 0;
+	padding: 0;
+}
+
+@media print {
+	@page {
+		size: letter;
+	}
+	html, html.dark {
+		--bg: #ffffff;
+		--surface: #f8fafc;
+		--surface-alt: #f1f5f9;
+		--border: #e2e8f0;
+		--text: #1e293b;
+		--text-muted: #64748b;
+		--heading: #0f172a;
+		--accent: #0f766e;
+		--accent-soft: #f0fdfa;
+		--code-bg: #f1f5f9;
+		--code-fg: #be123c;
+	}
+	.viewer-toolbar {
+		display: none !important;
+	}
+	.doc-shell {
+		max-width: none;
+		padding: 0;
+	}
+	body {
+		font-size: 10pt;
+	}
+	h2 {
+		margin-top: 18px;
+	}
+	h2 + p {
+		break-after: avoid;
+		page-break-after: avoid;
+	}
+	/* Evitar cortar bloques largos de acordeon si superan una pagina */
+	details {
+		break-inside: auto;
+	}
+	details > summary {
+		break-after: avoid;
+	}
+}

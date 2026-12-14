@@ -1,0 +1,12 @@
+{
+  "name": "md-to-pdf",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "highlight.js": "^11.11.1",
+    "marked": "^15.0.12",
+    "marked-highlight": "^2.2.1",
+    "mermaid": "^11.6.0",
+    "puppeteer-core": "^24.9.0"
+  }
+}

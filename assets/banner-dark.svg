@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="Senior Skill Kit">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="180" rx="14" fill="url(#bg-dark)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="0" y="0" width="880" height="4" rx="2" fill="url(#accent-dark)"/>
+  <text x="44" y="54" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.2">/SENIOR · ANTIGRAVITY + CLAUDE CODE</text>
+  <text x="44" y="96" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="700">Senior Skill Kit</text>
+  <text x="44" y="124" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">Criterio arquitectonico, depuracion de causa raiz, documentacion limpia y flujo Git en todas tus PCs.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="44" y="140" width="110" height="24" rx="6" fill="#1e3a8a" fill-opacity="0.45" stroke="#3b82f6"/>
+    <text x="99" y="156" fill="#93c5fd" text-anchor="middle">Architect</text>
+
+    <rect x="164" y="140" width="128" height="24" rx="6" fill="#78350f" fill-opacity="0.45" stroke="#f59e0b"/>
+    <text x="228" y="156" fill="#fcd34d" text-anchor="middle">Debug + Build</text>
+
+    <rect x="302" y="140" width="118" height="24" rx="6" fill="#14532d" fill-opacity="0.45" stroke="#22c55e"/>
+    <text x="361" y="156" fill="#86efac" text-anchor="middle">Review + Docs</text>
+
+    <rect x="430" y="140" width="136" height="24" rx="6" fill="#4c1d95" fill-opacity="0.45" stroke="#8b5cf6"/>
+    <text x="498" y="156" fill="#c4b5fd" text-anchor="middle">Frontend + Git</text>
+  </g>
+</svg>
