@@ -403,20 +403,6 @@ node "$env:USERPROFILE\.gemini\config\skills\md-to-pdf\build.mjs" .\docs\archivo
 - **Para usar tu versión personal en una skill duplicada**: pídelo explícito en el prompt (ej. *"Usa mi skill global de audit-module"*).
 
 ---
-
-<a id="7-instalación-sincronización-multi-pc-y-extensión"></a>
-## 7. Instalación, Sincronización Multi-PC y Extensión
-
-### Subir por primera vez a tu GitHub privado
-
-```powershell
-cd "$HOME\Documents\senior-skill-kit"
-git add .
-git commit -m "chore: initial senior skill kit"
-git remote add origin <URL-DE-TU-REPO-PRIVADO>
-git push -u origin main
-```
-
 <details>
 <summary><b>Instalar y verificar en otra computadora (Windows / macOS / Linux)</b></summary>
 
