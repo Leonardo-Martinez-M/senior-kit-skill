@@ -448,8 +448,8 @@ chmod +x sync.sh && ./sync.sh
 
 ---
 
-<a id="8-referencias-open-source"></a>
-## 8. Referencias Open-Source
+<a id="7-referencias-open-source"></a>
+## 7. Referencias Open-Source
 
 Las prácticas destiladas en este kit se apoyan en repositorios públicos de referencia con alta adopción en la comunidad:
 
